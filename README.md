@@ -1,16 +1,34 @@
-## Hi there 👋
+# 👋 Hello, I'm Adnan Qaiser!
 
-<!--
-**adnanqaiser/adnanqaiser** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🚀 Senior Website Developer | WordPress & AI Specialist | UI/UX Enthusiast
 
-Here are some ideas to get you started:
+I am a results-driven professional with **8+ years of industry experience** in building high-performance web solutions. I specialize in creating ultra-modern landing pages, complex web applications, and AI-integrated workflows that consistently deliver **90+ PageSpeed scores**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ My Tech Stack
+
+| Category | Skills |
+| :--- | :--- |
+| **Frontend** | React.js, TypeScript, Tailwind CSS (v4), Next.js |
+| **Backend** | PHP, Laravel, Node.js |
+| **CMS** | WordPress Expert, Elementor Pro |
+| **Tools & AI** | n8n Automation, Git, VS Code (Cline/AI-Assisted Coding) |
+
+---
+
+### 📊 Professional Highlights
+* ⚡ **Performance First:** Every project I build is optimized for speed and SEO excellence.
+* 🤖 **AI Integration:** Expertise in connecting business workflows with modern AI tools.
+* 📱 **Modern Aesthetics:** Focused on high-end, dark-themed, and fully responsive designs.
+* 🎓 **Education:** B.Tech (2014–2016).
+
+---
+
+### 📫 Let's Connect!
+* 💼 **Portfolio:** [AQ.DEV](https://my-portfolio-pied-12.vercel.app)
+* 📧 **Email:** [qaiseradnan51@gmail.com](mailto:qaiseradnan51@gmail.com)
+* 📍 **Location:** Kohat, Pakistan / Remote Worldwide
+
+---
+*“I don't just write code; I build digital experiences that drive business results.”*
