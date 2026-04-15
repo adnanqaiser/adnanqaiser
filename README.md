@@ -21,12 +21,13 @@ I am a results-driven professional with **8+ years of industry experience** in b
 * ⚡ **Performance First:** Every project I build is optimized for speed and SEO excellence.
 * 🤖 **AI Integration:** Expertise in connecting business workflows with modern AI tools.
 * 📱 **Modern Aesthetics:** Focused on high-end, dark-themed, and fully responsive designs.
-* 🎓 **Education:** B.Tech (2014–2016).
+* 🎓 **Education:** Graduation
+University of Karachi 2008 - 2012
 
 ---
 
 ### 📫 Let's Connect!
-* 💼 **Portfolio:** (https://my-portfolio-pied-12.vercel.app)
+* 💼 **Portfolio:** https://my-portfolio-pied-12.vercel.app
 * 📧 **Email:** [qaiseradnan51@gmail.com](mailto:qaiseradnan51@gmail.com)
 * 📍 **Location:** KPK, Pakistan / Remote Worldwide
 
