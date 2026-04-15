@@ -26,7 +26,7 @@ I am a results-driven professional with **8+ years of industry experience** in b
 ---
 
 ### 📫 Let's Connect!
-* 💼 **Portfolio:** [AQ.DEV](https://my-portfolio-pied-12.vercel.app)
+* 💼 **Portfolio:** (https://my-portfolio-pied-12.vercel.app)
 * 📧 **Email:** [qaiseradnan51@gmail.com](mailto:qaiseradnan51@gmail.com)
 * 📍 **Location:** KPK, Pakistan / Remote Worldwide
 
