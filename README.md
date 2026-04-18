@@ -22,7 +22,7 @@ I am a results-driven professional with **8+ years of industry experience** in b
 * 🤖 **AI Integration:** Expertise in connecting business workflows with modern AI tools.
 * 📱 **Modern Aesthetics:** Focused on high-end, dark-themed, and fully responsive designs.
 * 🎓 **Education:** Graduation
-University of Karachi 2008 - 2012
+University of Karachi 2010 - 2014
 
 ---
 
