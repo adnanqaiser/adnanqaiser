@@ -13,7 +13,7 @@ I am a results-driven professional with **8+ years of industry experience** in b
 | **Frontend** | React.js, TypeScript, Tailwind CSS (v4), Next.js |
 | **Backend** | PHP, Laravel, Node.js |
 | **CMS** | WordPress Expert, Elementor Pro |
-| **Tools & AI** | n8n Automation, Git, VS Code (Cline/AI-Assisted Coding) |
+| **Tools & AI** | n8n Automation, Git, VS Code (AI-Assisted Coding) |
 
 ---
 
